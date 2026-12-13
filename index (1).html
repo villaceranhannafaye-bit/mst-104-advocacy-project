@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>No to Colorum Surveyors</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@700;800&display=swap">
+<style>
+
+:root{--bg:#F6EFE6;--hero:#D68A6C;--ink:#5A1308;--red:#B81D10;--yellow:#FFD21F;--paper:#F6EFE6;--light:#FFF1DC;--dark:#5A1308;--font:Barlow,system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.6}
+.box{max-width:960px;margin:0 auto;padding:0 1.25rem}
+section{padding:3rem 0}
+h1,h2,h3{margin:0 0 .6rem;line-height:1.1}
+h2{color:var(--yellow)}
+.nav{background:var(--red);padding:.8rem 0}
+.nav .box{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+.nav a{color:var(--light);margin-left:1rem}
+.logo{font-weight:800;color:var(--yellow)}
+.top{background:var(--hero);padding:4rem 0}
+.top h1{color:var(--red)}
+.top p{color:var(--ink)}
+.btn{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:800;padding:.7rem 1.4rem;border-radius:999px;text-decoration:none}
+.cards{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--paper);color:var(--ink);padding:1.2rem}
+.card h3{color:var(--red)}
+.dark{background:var(--dark)}
+.flag{background:var(--red);border-left:8px solid var(--yellow);padding:.8rem 1.2rem;margin-bottom:1rem}
+.flag h3{color:var(--yellow)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-bottom:.8rem}
+.say{background:var(--light);color:var(--ink);padding:.8rem 1rem}
+.mean{background:var(--yellow);color:var(--ink);padding:.8rem 1rem;font-weight:700}
+@media (max-width:620px){.row{grid-template-columns:1fr}}
+.verify{background:#F4DCCF}
+.verify h2{color:var(--red)}
+.verify .sub{color:var(--ink)}
+footer{background:var(--red);color:var(--light);text-align:center;padding:1.6rem 1rem}
+footer b{color:var(--yellow)}
+html{scroll-behavior:smooth}
+.nav{position:sticky;top:0;z-index:2}
+.nav a:first-child{margin-left:0}.nav a{display:inline-block;margin-right:.4rem}
+.top h1{font-size:clamp(2.2rem,7vw,4rem);max-width:14ch;font-weight:900}
+.top p{font-size:1.25rem;font-weight:700}
+#what h2,#law h2{color:var(--red)}
+.cards .card{border-top:6px solid var(--red)}
+.card{border-radius:8px;background:#fff}
+.dark{color:var(--light)}
+.verify{color:var(--ink)}
+label{display:flex;gap:.7rem;padding:.55rem 0;cursor:pointer}
+input{width:1.2rem;height:1.2rem;flex:none;accent-color:var(--red);margin-top:.2rem}
+#result{font-weight:800;padding:.8rem 1rem;background:var(--yellow);border-radius:6px}
+a{color:inherit}:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.src{font-size:.9rem}
+section{scroll-margin-top:4rem}
+.idc{max-width:460px;margin-top:2rem;background:linear-gradient(135deg,#fff,#FFF1DC);border:2px solid var(--red);border-radius:16px;overflow:hidden;box-shadow:0 8px 20px #5a130840}
+.idc header{background:var(--red);color:var(--yellow);padding:.7rem 1rem;border-bottom:5px solid var(--yellow)}
+.idc header h3{margin:0}.idc header small{color:#fff}
+.who{display:flex;gap:1rem;padding:1rem 1rem 0}
+.pic{width:84px;height:100px;flex:none;border:2px dashed var(--red);border-radius:6px;display:grid;place-items:center;font-size:2rem;font-weight:900;color:var(--red)}
+.who p{margin:0;flex:1;font-size:.9rem}.who span{display:block;border-bottom:1px solid var(--ink);margin-bottom:.3rem}
+.idc #list,.idc .src{padding:0 1rem}.idc #list{margin-top:.6rem}
+.idc #result{margin:.8rem 0;border-radius:0;text-align:center}
+.idc.ok{border-color:#1B7A3A;background:linear-gradient(135deg,#fff,#E3F6E8)}
+.idc.ok header{background:#1B7A3A;color:#fff;border-bottom-color:#8FD6A5}
+.idc.ok .pic{color:#1B7A3A;border-color:#1B7A3A}
+.idc.ok input{accent-color:#1B7A3A}
+.idc.ok #result{background:#1B7A3A;color:#fff}
+h1,h2,h3,.logo,.btn{font-family:"Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.01em}
+h2{font-size:2.2rem}h3{font-size:1.4rem}.logo{font-size:1.3rem}.btn{font-size:1.2rem}
+.who b{font-weight:700}
+button.btn{border:2px solid var(--ink);cursor:pointer;margin-top:.4rem}
+button.btn:disabled{opacity:.45;cursor:default}
+[hidden]{display:none!important}
+#game .card.right{background:#D9F2DF;border-top-color:#1B7A3A;box-shadow:0 0 0 4px #1B7A3A}
+#game .card.wrong{background:#FDE0DC;border-top-color:#B81D10;box-shadow:0 0 0 4px #B81D10}
+.card.right #gf,.card.wrong #gf{color:#fff;font-weight:700;padding:.6rem .8rem;border-radius:6px;background:#1B7A3A}
+.card.wrong #gf{background:#B81D10}
+button.btn.good{background:#1B7A3A;color:#fff;opacity:1}
+button.btn.bad{background:#B81D10;color:#fff;opacity:1}
+.nav{background:linear-gradient(90deg,#5A1308,#B81D10 55%,#D9481C);box-shadow:0 3px 12px #5a130855;border-bottom:4px solid var(--yellow)}
+.top{position:relative;overflow:hidden;background:repeating-radial-gradient(circle at 85% 20%,transparent 0 34px,#5a13081c 35px 37px),linear-gradient(135deg,#FFD9A0,#E8906A 55%,#C9724F);padding:4rem 0 6rem}
+.top .box{display:flex;flex-wrap:wrap;align-items:center;gap:2rem}
+.top .txt{flex:1 1 320px}.top svg{flex:0 1 320px;width:100%;margin:auto}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:45px;background:#F6EFE6;clip-path:polygon(0 100%,0 70%,20% 20%,42% 75%,65% 10%,82% 60%,100% 15%,100% 100%)}
+.btn{background:linear-gradient(180deg,#FFE35C,#FFC400);box-shadow:0 4px 0 #5A1308}
+#what,#law{background:linear-gradient(#b81d100f 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,#b81d100f 1px,transparent 1px) 0 0/28px 28px,#F6EFE6}
+.dark{background:repeating-radial-gradient(circle at 10% 15%,transparent 0 40px,#ffd21f14 41px 43px),linear-gradient(160deg,#7A1B0C,#3D0C04)}
+.verify{background:radial-gradient(circle at 90% 8%,#FFD21F66 0 80px,transparent 81px),linear-gradient(180deg,#F4DCCF,#EBC0A8)}
+h2::before{content:"";display:inline-block;width:.6em;height:.6em;margin-right:.4em;background:currentColor;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.cards .card{border:0;border-radius:18px 4px 18px 4px;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#FFD21F,#B81D10) border-box;border:3px solid transparent;box-shadow:0 8px 18px #5a130826}
+.flag{position:relative;border-radius:4px 30px 30px 4px;background:linear-gradient(90deg,#B81D10,#D9481C);box-shadow:0 6px 14px #0004;padding-right:3.5rem}
+.flag::after{content:"!";position:absolute;right:1rem;top:50%;transform:translateY(-50%);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);width:2rem;height:2rem;background:var(--yellow);color:var(--ink);display:grid;place-items:center;font-weight:900;}
+.say{border-radius:18px 18px 18px 2px}.mean{border-radius:18px 18px 2px 18px;background:linear-gradient(135deg,#FFE35C,#FFB800)}
+footer{background:repeating-linear-gradient(45deg,#FFD21F 0 18px,#5A1308 18px 36px) top/100% 12px no-repeat,linear-gradient(135deg,#B81D10,#5A1308);padding-top:2.5rem}
+mark{background:linear-gradient(transparent 45%,#FFD21F 45%);color:inherit;font-weight:700;padding:0 .1em}
+.ra{color:var(--red)}
+</style>
+</head>
+<body>
+
+<div class="nav"><div class="box">
+  <span class="logo">No to Colorum Surveyors</span>
+  <div><a href="#what">What’s colorum?</a><a href="#flags">Red flags</a><a href="#verify">Verify</a><a href="#game">Play</a><a href="#law">The law</a></div>
+</div></div>
+
+<header class="top"><div class="box">
+<div class="txt">
+<h1>Know Your Surveyor, Secure Your Land.</h1>
+<p>Walang lisensya, walang sukat. No license, no survey. No “trust me, bro.”</p>
+<a class="btn" href="#verify">Check a surveyor</a>
+</div>
+<svg viewBox="0 0 320 280" role="img" aria-label="Total station measuring a lot with four corner markers">
+<polygon points="30,215 190,180 300,230 120,268" fill="#FFF1DC" fill-opacity=".75" stroke="#5A1308" stroke-width="3" stroke-dasharray="9 6"/>
+<g fill="#B81D10" stroke="#FFD21F" stroke-width="3"><circle cx="30" cy="215" r="8"/><circle cx="190" cy="180" r="8"/><circle cx="300" cy="230" r="8"/><circle cx="120" cy="268" r="8"/></g>
+<path d="M150 110 105 240M150 110 195 240M150 110V225" stroke="#5A1308" stroke-width="7" stroke-linecap="round" fill="none"/>
+<rect x="122" y="52" width="56" height="62" rx="10" fill="#FFD21F" stroke="#5A1308" stroke-width="4"/>
+<circle cx="150" cy="78" r="14" fill="#5A1308"/><circle cx="155" cy="73" r="4" fill="#fff"/>
+<path d="M135 52q15-22 30 0" fill="none" stroke="#5A1308" stroke-width="5"/>
+<path d="M178 78 290 225" stroke="#B81D10" stroke-width="2" stroke-dasharray="6 5"/>
+</svg>
+</div></header>
+
+<section id="what"><div class="box">
+<h2>What’s a colorum surveyor?</h2>
+<p>A “colorum” surveyor is someone who does geodetic engineering work without a valid license from the Professional Regulation Commission (PRC). Practicing this way is illegal, even if the person owns equipment or has years of field experience. A shiny total station is not a license.</p>
+<div class="cards"><div class="card"><h3>No license, no survey</h3><p>Only a licensed Geodetic Engineer may practice the profession in the Philippines.</p></div><div class="card"><h3>Experience is not a license</h3><p>A helper, instrument man or former assistant cannot take responsibility for your survey.</p></div><div class="card"><h3>Borrowed names don’t count</h3><p>A licensed engineer should not sign or seal work they did not do or supervise.</p></div></div>
+</div></section>
+
+<section id="flags" class="dark"><div class="box">
+<h2>Spot the red flags</h2>
+<p>One sign alone may not prove anything, but each is a reason to verify before you pay. Your lot deserves better than “pwede na ’yan.”</p>
+<div class="flag"><h3>Too cheap to be true</h3><p>A price far below other quotes may mean skipped research, skipped fieldwork or no license.</p></div>
+<div class="flag"><h3>No PRC ID to show</h3><p>They dodge the question, show only a photo, or the ID has expired.</p></div>
+<div class="flag"><h3>The mystery signer</h3><p>The person measuring says an engineer you never meet will “just sign it.”</p></div>
+<div class="flag"><h3>No written agreement</h3><p>No contract, no official receipt, and full payment asked up front.</p></div>
+<div class="flag"><h3>Rushed promises</h3><p>They guarantee a title or approval in a few days.</p></div>
+<h2 style="margin-top:2.5rem">Colorum translator</h2>
+<div class="row"><div class="say">They say: “Mura lang, suki rate.”</div><div class="mean">They mean: You may pay twice when the survey has to be redone.</div></div>
+<div class="row"><div class="say">They say: “Kakilala ko ang pipirma.”</div><div class="mean">They mean: I can’t sign this myself.</div></div>
+<div class="row"><div class="say">They say: “Hindi na kailangan ng kontrata.”</div><div class="mean">They mean: There will be nothing to hold me to.</div></div>
+<div class="row"><div class="say">They say: “Ganyan din ang sukat ng kapitbahay.”</div><div class="mean">They mean: I’m guessing your boundary.</div></div>
+</div></section>
+
+<section id="verify" class="verify"><div class="box">
+<h2>Verify in 3 steps</h2>
+<p class="sub">It takes a few minutes. Boundary fights can take years.</p>
+<div class="cards"><div class="card"><h3>1. Ask</h3><p>Ask for their full name, PRC license number and PRC ID. Check the expiry date.</p></div><div class="card"><h3>2. Check</h3><p>Search the name on <a href="https://online.prc.gov.ph/Verification">PRC online verification</a>. Choose Geodetic Engineer as the profession.</p></div><div class="card"><h3>3. Match</h3><p>Make sure the face, name and number match, and that this engineer will supervise and sign your plan.</p></div></div>
+<div class="idc">
+<header><h3>Before you pay</h3><small>Surveyor check card (not an official ID)</small></header>
+<div class="who"><div class="pic" aria-hidden="true">?</div>
+<p><span>Name: <b>Engr. Juan D. Sukat (sample)</b></span><span>Profession: <b>Geodetic Engineer</b></span><span>License no.: <b>0000000 (sample)</b></span><span>Valid until: <b>Check the date. Really.</b></span><span>Specialty: <b>Corners that stay put</b></span></p></div>
+<div id="list">
+<label><input type="checkbox">I saw a PRC ID that has not expired.</label>
+<label><input type="checkbox">The name appears in PRC online verification as a Geodetic Engineer.</label>
+<label><input type="checkbox">The person on the ID is the one responsible for my survey.</label>
+<label><input type="checkbox">We have a written agreement with the fee and scope of work.</label>
+</div>
+<p id="result" aria-live="polite">0 of 4 confirmed. Wallet stays closed.</p>
+<p class="src">This checklist is a guide only. It does not check the PRC database.</p>
+</div>
+</div></section>
+
+<section id="game" class="dark"><div class="box">
+<h2>Legit or colorum?</h2>
+<p>Five suspects. Trust your instincts, then trust PRC.</p>
+<div class="card" style="max-width:520px">
+<h3 id="gq" aria-live="polite"></h3>
+<button class="btn" data-a="1">Legit-ish</button> <button class="btn" data-a="0">Colorum alert</button>
+<p id="gf" aria-live="polite"></p>
+<button class="btn" id="gn" hidden>Next suspect</button>
+</div>
+</div></section>
+
+<section id="law"><div class="box">
+<h2>Why it matters (ask the neighbors)</h2>
+<p>Examples of what can go wrong (illustrative scenarios):</p>
+<div class="cards"><div class="card"><h3>Boundary dispute</h3><p>A fence is built on a wrong corner. Later the neighbor’s survey shows it crosses their lot.</p></div><div class="card"><h3>Rejected papers</h3><p>A family pays for a subdivision plan without a valid signature and seal, then has to pay for a new one.</p></div><div class="card"><h3>Delayed sale</h3><p>A buyer finds that the lot on the ground does not match the documents and backs out.</p></div></div>
+<h2 style="margin-top:2.5rem">Know the law</h2>
+<div class="card">
+<h3><mark>R.A. 8560</mark>, <i>Philippine Geodetic Engineering Act of 1998</i></h3>
+<p>This law regulates who may practice geodetic engineering. It was <i>amended</i> by <b class="ra">R.A. 9200</b> in 2003.</p>
+<ul>
+<li><b class="ra">Section 19:</b> <b>no one may practice without a license.</b></li>
+<li><b class="ra">Section 20:</b> plans are <b>signed and sealed</b> by the responsible licensed engineer.</li>
+<li><b class="ra">Section 22:</b> a license can be <b>suspended or revoked</b> for <i>abetting illegal practice</i>.</li>
+<li><b class="ra">Penalty</b> <i>(as stated in the implementing rules)</i>: <mark>a fine of ₱50,000 to ₱200,000</mark>, <mark>imprisonment of 6 months to 6 years</mark>, or both.</li>
+</ul>
+<p class="src"><b>Sources:</b> <i><a href="https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/3939">R.A. 8560, Supreme Court E-Library</a> and <a href="https://legaldex.com/laws/rules-and-regulations-implementing-the-philippine-geodetic-engineering-act-of">Implementing Rules (LegalDex)</a></i>.</p>
+</div>
+<h3 style="margin-top:2rem">Think you met a colorum surveyor?</h3>
+<p>Keep receipts, messages, plans and names, then report it to the PRC, which enforces this law.</p>
+</div></section>
+
+<footer>
+<b>No to Colorum Surveyors!</b><br>
+Hanna Faye Villaceran- BSGE 3
+</footer>
+<script>
+const boxes=[...document.querySelectorAll('#list input')];
+document.getElementById('list').onchange=()=>{const n=boxes.filter(b=>b.checked).length;
+document.querySelector('.idc').classList.toggle('ok',n===4);
+document.querySelector('.pic').textContent=n===4?'✓':'?';
+document.getElementById('result').textContent=n+' of 4 confirmed. '+(n===4?'Good to proceed. Keep those receipts.':'Wallet stays closed.')};
+
+const Q=[["“Cash only, no receipt. Secret natin ’to.”",0,"Secrets are for surprise parties, not surveys."],
+["Shows a valid PRC ID and lets you verify it.",1,"A good sign. Now actually verify it."],
+["“My cousin is an engineer. I borrow his seal.”",0,"Seals are not for lending, like toothbrushes."],
+["Gives a written contract with the fee and scope.",1,"Paperwork: boring, beautiful. Still check the license."],
+["“No need to measure. I can feel the boundary.”",0,"Unless he is a human GPS, run."]];
+const $=id=>document.getElementById(id),ans=[...document.querySelectorAll('[data-a]')];
+let i=0,score=0;
+function show(){$('gq').textContent=Q[i][0];$('gf').textContent='Suspect '+(i+1)+' of '+Q.length;$('gn').hidden=true;$('gq').parentElement.classList.remove('right','wrong');ans.forEach(b=>{b.hidden=false;b.disabled=false;b.classList.remove('good','bad')})}
+ans.forEach(b=>b.onclick=()=>{const ok=+b.dataset.a===Q[i][1];score+=ok;$('gf').textContent=(ok?'✓ Correct! ':'✗ Wrong. ')+Q[i][2];ans.forEach(x=>{x.disabled=true;if(+x.dataset.a===Q[i][1])x.classList.add('good')});if(!ok)b.classList.add('bad');$('gq').parentElement.classList.add(ok?'right':'wrong');$('gn').textContent=i<Q.length-1?'Next suspect':'See my rank';$('gn').hidden=false});
+$('gn').onclick=()=>{if(i<Q.length-1){i++;show()}else if(i===Q.length-1){i++;$('gq').textContent=score+'/5: '+(score===5?'Boundary Guardian':score>=3?'Sharp-Eyed Lot Owner':'Colorum Magnet (study up!)');$('gf').textContent='';$('gq').parentElement.classList.remove('right','wrong');ans.forEach(b=>b.hidden=true);$('gn').textContent='Play again'}else{i=score=0;show()}};
+show();
+</script>
+</body>
+</html>
